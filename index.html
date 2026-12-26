@@ -1,0 +1,312 @@
+<!-- c:\Users\SuperB Gears\Desktop\Web Build\index.html -->
+<!DOCTYPE html>
+<html lang="km" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Cambo Analyzer — ឧបករណ៍វិភាគរូបភាព វីដេអូ និង Link (YouTube, TikTok, Facebook, Instagram, X) លម្អិត ហើយបង្កើត Detail Prompt សម្រាប់បង្កើតរូបភាព និងវីដេអូដោយឥតគិតថ្លៃ។">
+  <meta property="og:title" content="Cambo Analyzer — Free Image, Video &amp; Link Prompt Generator">
+  <meta property="og:description" content="វិភាគរូបភាព វីដេអូ និង Link បណ្តាញសង្គមលម្អិត ដើម្បីបង្កើត Detail Prompt សម្រាប់ AI Image &amp; Video។">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#0b1120">
+  <title>Cambo Analyzer — វិភាគរូបភាព វីដេអូ &amp; Link បង្កើត Detail Prompt</title>
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230284c7'/%3E%3Cpath d='M18 44L28 20h8l10 24h-7l-2-5H27l-2 5h-7zm11-11h6l-3-8-3 8z' fill='%23ffffff'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Khmer:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#analyzerWorkspace">រំលងទៅឧបករណ៍វិភាគ</a>
+
+  <header class="site-header" id="top">
+    <div class="container nav-wrapper">
+      <a href="#top" class="brand" aria-label="Cambo Analyzer Home">
+        <span class="brand-mark" aria-hidden="true">CA</span>
+        <span class="brand-text">Cambo Analyzer</span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="navToggle"
+        aria-expanded="false"
+        aria-controls="primaryNav"
+        aria-label="បើក ឬបិទម៉ឺនុយ"
+      >
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+      <nav class="primary-nav" id="primaryNav" aria-label="ម៉ឺនុយមេ">
+        <ul class="nav-list">
+          <li><a href="#analyzerWorkspace" data-i18n="navTool">ឧបករណ៍វិភាគ</a></li>
+          <li><a href="#howItWorks" data-i18n="navFlow">ដំណើរការ</a></li>
+          <li><a href="#aiSettings" data-i18n="navAi">AI Key (ជម្រើស)</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <button type="button" class="btn-ghost" id="langToggle">EN / ខ្មែរ</button>
+          <button type="button" class="btn-ghost" id="themeToggle" aria-label="ប្តូរពន្លឺ ឬងងឹត">☀ / 🌙</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero-compact">
+      <div class="container">
+        <span class="badge" data-i18n="heroBadge">100% Free Tool • Cross-Browser • Auto SSL</span>
+        <h1 data-i18n="heroTitle">វិភាគរូបភាព វីដេអូ និង Link យ៉ាងលម្អិត រួចបង្កើត Detail Prompt</h1>
+        <p class="lead" data-i18n="heroLead">
+          បញ្ចូលរូបភាព វីដេអូ ឬ Link ពី YouTube, TikTok, Facebook, Instagram, X និងគេហទំព័រផ្សេងៗ ដើម្បីវិភាគពន្លឺ ពណ៌ ប្លង់កាមេរ៉ា ចលនា និងបង្កើត Prompt សម្រាប់បង្កើតរូបភាព និងវីដេអូ AI។
+        </p>
+      </div>
+    </section>
+
+    <section class="workspace-section" id="analyzerWorkspace">
+      <div class="container workspace-grid">
+        <!-- Left Column: Input Flow -->
+        <div class="panel input-panel">
+          <div class="panel-header">
+            <h2 data-i18n="stepInputTitle">១. បញ្ចូលប្រភពសម្រាប់វិភាគ</h2>
+            <span class="pill-free" data-i18n="modeBadge">Free Local + Optional Gemini AI</span>
+          </div>
+
+          <div class="tabs" role="tablist" aria-label="ប្រភេទប្រភព">
+            <button type="button" class="tab-btn is-active" role="tab" aria-selected="true" data-tab="image" id="tabBtnImage" data-i18n="tabImage">
+              រូបភាពផ្ទាល់
+            </button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="video" id="tabBtnVideo" data-i18n="tabVideo">
+              វីដេអូផ្ទាល់
+            </button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="link" id="tabBtnLink" data-i18n="tabLink">
+              Link (YT / TT / FB / IG / X)
+            </button>
+          </div>
+
+          <!-- Tab 1: Image Upload -->
+          <div class="tab-pane is-active" id="paneImage" role="tabpanel" aria-labelledby="tabBtnImage">
+            <label class="dropzone" id="imageDropzone" for="imageInput">
+              <input type="file" id="imageInput" accept="image/*" class="sr-only">
+              <strong data-i18n="dropImageTitle">ជ្រើសរើស ឬអូសរូបភាពដាក់ទីនេះ (ឬ Ctrl+V)</strong>
+              <span data-i18n="dropImageHint">គាំទ្រ JPG, PNG, WebP, GIF, AVIF • ដំណើរការលើគ្រប់ Browser</span>
+            </label>
+            <div class="preview-box is-hidden" id="imagePreviewBox">
+              <img id="imagePreview" alt="រូបភាពដែលបានបញ្ចូល">
+              <div class="preview-meta" id="imageQuickMeta"></div>
+            </div>
+          </div>
+
+          <!-- Tab 2: Video Upload -->
+          <div class="tab-pane" id="paneVideo" role="tabpanel" aria-labelledby="tabBtnVideo">
+            <label class="dropzone" id="videoDropzone" for="videoInput">
+              <input type="file" id="videoInput" accept="video/*" class="sr-only">
+              <strong data-i18n="dropVideoTitle">ជ្រើសរើស ឬអូសវីដេអូដាក់ទីនេះ</strong>
+              <span data-i18n="dropVideoHint">គាំទ្រ MP4, WebM, MOV • ទាញយក Keyframes ស្វ័យប្រវត្តិក្នុង Browser</span>
+            </label>
+            <div class="preview-box is-hidden" id="videoPreviewBox">
+              <video id="videoPreview" controls playsinline muted preload="metadata"></video>
+              <div class="preview-meta" id="videoQuickMeta"></div>
+            </div>
+          </div>
+
+          <!-- Tab 3: Link Analyzer -->
+          <div class="tab-pane" id="paneLink" role="tabpanel" aria-labelledby="tabBtnLink">
+            <div class="field">
+              <label for="mediaUrlInput" data-i18n="linkLabel">បញ្ចូល Link (YouTube, TikTok, Facebook, Instagram, X, Other)</label>
+              <div class="url-input-row">
+                <input
+                  type="url"
+                  id="mediaUrlInput"
+                  placeholder="https://www.youtube.com/watch?v=... ឬ TikTok / FB / IG / X"
+                  autocomplete="off"
+                >
+                <span class="platform-chip" id="platformChip">Auto Detect</span>
+              </div>
+            </div>
+
+            <div class="sample-links">
+              <span class="muted-label" data-i18n="sampleLabel">សាកល្បងលឿន:</span>
+              <button type="button" class="chip-btn" data-sample-url="https://www.youtube.com/watch?v=aqz-KE-bpKQ">YouTube Sample</button>
+              <button type="button" class="chip-btn" data-sample-url="https://www.tiktok.com/@tiktok/video/7106594312292453675">TikTok Sample</button>
+              <button type="button" class="chip-btn" data-sample-url="https://x.com/NASA/status/1800000000000000000">X Sample</button>
+            </div>
+
+            <div class="preview-box is-hidden" id="linkPreviewBox">
+              <img id="linkThumbPreview" alt="រូបភាព Thumbnail ពី Link" class="is-hidden">
+              <div class="preview-meta" id="linkQuickMeta"></div>
+            </div>
+          </div>
+
+          <!-- Shared Controls -->
+          <div class="controls-block">
+            <div class="controls-row">
+              <div class="field">
+                <label for="stylePreset" data-i18n="styleLabel">រចនាបថ Prompt (Output Style)</label>
+                <select id="stylePreset">
+                  <option value="cinematic">Cinematic Photorealistic</option>
+                  <option value="commercial">Commercial Product / Studio</option>
+                  <option value="documentary">Documentary / Natural</option>
+                  <option value="3d">3D CGI / Unreal Engine Style</option>
+                  <option value="anime">Anime / Stylized Illustration</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="promptTarget" data-i18n="targetLabel">គោលដៅបង្កើត</label>
+                <select id="promptTarget">
+                  <option value="both" data-i18n="optBoth">ទាំង Image &amp; Video Prompt</option>
+                  <option value="image" data-i18n="optImage">Image Prompt ប៉ុណ្ណោះ</option>
+                  <option value="video" data-i18n="optVideo">Video Prompt ប៉ុណ្ណោះ</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="contextNotes" data-i18n="notesLabel">ព័ត៌មានបន្ថែម ឬប្រធានបទក្នុងរូប/វីដេអូ (ជម្រើស)</label>
+              <textarea
+                id="contextNotes"
+                rows="2"
+                placeholder="ឧ. នារីខ្មែរពាក់អាវបុរាណដើរមាត់ទន្លេពេលថ្ងៃលិច កាមេរ៉ា Slow motion..."
+              ></textarea>
+            </div>
+
+            <div class="action-bar">
+              <button type="button" class="btn-primary btn-full" id="analyzeBtn" data-i18n="btnAnalyze">
+                ចាប់ផ្តើមវិភាគ និងបង្កើត Detail Prompt
+              </button>
+              <button type="button" class="btn-secondary" id="resetBtn" data-i18n="btnReset">សម្អាត</button>
+            </div>
+
+            <p class="status-banner" id="analyzeStatus" role="status" aria-live="polite"></p>
+          </div>
+        </div>
+
+        <!-- Right Column: Detailed Analysis & Prompt Output -->
+        <div class="panel output-panel">
+          <div class="panel-header">
+            <h2 data-i18n="stepOutputTitle">២. លទ្ធផលវិភាគ &amp; Detail Prompts</h2>
+            <div class="export-actions">
+              <button type="button" class="btn-ghost" id="copyAllBtn" disabled data-i18n="btnCopyAll">Copy ទាំងអស់</button>
+              <button type="button" class="btn-ghost" id="exportJsonBtn" disabled>JSON</button>
+            </div>
+          </div>
+
+          <div class="empty-state" id="emptyOutput">
+            <p data-i18n="emptyMsg">សូមជ្រើសរើសរូបភាព វីដេអូ ឬបញ្ចូល Link ខាងឆ្វេង រួចចុចប៊ូតុងវិភាគ ដើម្បីមើលរបាយការណ៍លម្អិត និង Prompt។</p>
+          </div>
+
+          <div class="results-body is-hidden" id="resultsBody">
+            <!-- Detailed Analysis Card -->
+            <div class="result-card">
+              <div class="result-card-head">
+                <h3 data-i18n="analysisHeading">ការវិភាគលម្អិត (Detailed Analysis)</h3>
+                <span class="engine-badge" id="engineUsedBadge">Local Engine</span>
+              </div>
+
+              <div class="metrics-grid" id="metricsGrid"></div>
+
+              <div class="palette-wrap is-hidden" id="paletteWrap">
+                <span class="sub-label" data-i18n="paletteLabel">ក្ដារពណ៌សំខាន់ៗ (ចុចដើម្បី Copy Hex):</span>
+                <div class="palette-swatches" id="paletteSwatches"></div>
+              </div>
+
+              <div class="keyframes-wrap is-hidden" id="keyframesWrap">
+                <span class="sub-label" data-i18n="keyframesLabel">Keyframes ដែលទាញចេញពីវីដេអូ:</span>
+                <div class="keyframes-strip" id="keyframesStrip"></div>
+              </div>
+
+              <div class="analysis-text" id="analysisSummary"></div>
+            </div>
+
+            <!-- Image Prompt Card -->
+            <div class="result-card" id="imagePromptCard">
+              <div class="result-card-head">
+                <h3 data-i18n="imgPromptHeading">Detail Prompt សម្រាប់បង្កើតរូបភាព (Image Prompt)</h3>
+                <button type="button" class="btn-ghost copy-target-btn" data-copy-target="imagePromptOut">Copy</button>
+              </div>
+              <textarea id="imagePromptOut" class="prompt-output" rows="5" readonly></textarea>
+
+              <div class="neg-row">
+                <span class="sub-label" data-i18n="negPromptLabel">Negative Prompt:</span>
+                <div class="inline-copy">
+                  <input type="text" id="negativePromptOut" readonly>
+                  <button type="button" class="btn-ghost copy-target-btn" data-copy-target="negativePromptOut">Copy</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Video Prompt Card -->
+            <div class="result-card" id="videoPromptCard">
+              <div class="result-card-head">
+                <h3 data-i18n="vidPromptHeading">Detail Prompt សម្រាប់បង្កើតវីដេអូ (Video Prompt)</h3>
+                <button type="button" class="btn-ghost copy-target-btn" data-copy-target="videoPromptOut">Copy</button>
+              </div>
+              <textarea id="videoPromptOut" class="prompt-output" rows="6" readonly></textarea>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Flow Explanation -->
+    <section class="section section-alt" id="howItWorks">
+      <div class="container">
+        <h2 data-i18n="flowTitle">លំដាប់ដំណើរការ (Flow) របស់ Cambo Analyzer</h2>
+        <div class="cards-grid">
+          <article class="card">
+            <span class="tag">Step 1</span>
+            <h3 data-i18n="flow1Title">បញ្ចូលប្រភពណាមួយក៏បាន</h3>
+            <p data-i18n="flow1Desc">Upload រូបភាព/វីដេអូផ្ទាល់ពីម៉ាស៊ីន ឬបិទភ្ជាប់ Link ពី YouTube, TikTok, Facebook, Instagram, X និងគេហទំព័រដទៃ។</p>
+          </article>
+          <article class="card">
+            <span class="tag">Step 2</span>
+            <h3 data-i18n="flow2Title">វិភាគបច្ចេកទេស និងសិល្បៈ</h3>
+            <p data-i18n="flow2Desc">ទាញយកទំហំ Aspect Ratio ក្ដារពណ៌ (Color Palette) ពន្លឺ កម្រិត Contrast Keyframes វីដេអូ និង Metadata ពី Link។</p>
+          </article>
+          <article class="card">
+            <span class="tag">Step 3</span>
+            <h3 data-i18n="flow3Title">បង្កើត Detail Prompt</h3>
+            <p data-i18n="flow3Desc">បំប្លែងលទ្ធផលវិភាគទៅជា Image Prompt &amp; Video Prompt លម្អិត សម្រាប់ប្រើជាមួយ AI នានា (Midjourney, Flux, Veo, Kling, Sora)។</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Optional Free AI Key Settings -->
+    <section class="section" id="aiSettings">
+      <div class="container settings-card">
+        <div>
+          <h2 data-i18n="aiTitle">ភ្ជាប់ Google Gemini Free API (ជម្រើសបន្ថែមសម្រាប់ AI Vision ជ្រៅ)</h2>
+          <p data-i18n="aiDesc">
+            ដោយលំនាំដើម Tool នេះវិភាគដោយឥតគិតថ្លៃ 100% ក្នុង Browser ផ្ទាល់។ ប្រសិនបើលោកគ្រូចង់ឱ្យ AI មើលឃើញសកម្មភាព សម្លៀកបំពាក់ និងវត្ថុក្នុងរូប/វីដេអូកាន់តែឆ្លាត អាចបញ្ចូល Free Gemini API Key ពី Google AI Studio (រក្សាទុកតែក្នុង Browser របស់អ្នកប៉ុណ្ណោះ)។
+          </p>
+        </div>
+
+        <div class="ai-key-box">
+          <label for="geminiKeyInput" data-i18n="aiKeyLabel">Gemini API Key (Optional)</label>
+          <div class="inline-copy">
+            <input type="password" id="geminiKeyInput" placeholder="AIza..." autocomplete="off">
+            <button type="button" class="btn-primary" id="saveKeyBtn" data-i18n="btnSaveKey">រក្សាទុក</button>
+            <button type="button" class="btn-secondary" id="clearKeyBtn" data-i18n="btnClearKey">លុប</button>
+          </div>
+          <p class="muted-note" id="aiKeyStatus"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="yearNow"></span> Cambo Analyzer • <span data-i18n="footerTag">Free Cross-Browser Media &amp; Prompt Tool</span></p>
+      <a href="#top" data-i18n="backTop">ត្រឡប់ទៅខាងលើ ↑</a>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
